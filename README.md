@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0057-insert-interval](https://github.com/ArjavJain1708/DSA-LEETCODE/tree/master/0057-insert-interval) |
 | [0778-swim-in-rising-water](https://github.com/ArjavJain1708/DSA-LEETCODE/tree/master/0778-swim-in-rising-water) |
 ## Binary Search
 |  |
